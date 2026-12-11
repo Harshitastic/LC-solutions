@@ -105,6 +105,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [3499-maximize-active-section-with-trade-i](https://github.com/Harshitastic/LC-solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Harshitastic/LC-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3614-process-string-with-special-operations-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/Harshitastic/LC-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -241,6 +242,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Harshitastic/LC-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Harshitastic/LC-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Harshitastic/LC-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3983-subsequence-after-one-replacement](https://github.com/Harshitastic/LC-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
