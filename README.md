@@ -106,6 +106,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Harshitastic/LC-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3983-subsequence-after-one-replacement](https://github.com/Harshitastic/LC-solutions/tree/master/3983-subsequence-after-one-replacement) |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/Harshitastic/LC-solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Trie
 |  |
 | ------- |
