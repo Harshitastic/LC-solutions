@@ -32,6 +32,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0090-subsets-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0090-subsets-ii) |
 | [0135-candy](https://github.com/Harshitastic/LC-solutions/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Harshitastic/LC-solutions/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Harshitastic/LC-solutions/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Harshitastic/LC-solutions/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/Harshitastic/LC-solutions/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Harshitastic/LC-solutions/tree/master/0217-contains-duplicate) |
@@ -126,6 +127,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0141-linked-list-cycle](https://github.com/Harshitastic/LC-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Harshitastic/LC-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Harshitastic/LC-solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Harshitastic/LC-solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Harshitastic/LC-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshitastic/LC-solutions/tree/master/0242-valid-anagram) |
@@ -155,6 +157,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Harshitastic/LC-solutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Harshitastic/LC-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshitastic/LC-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshitastic/LC-solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Harshitastic/LC-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -227,6 +230,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Harshitastic/LC-solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Harshitastic/LC-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Harshitastic/LC-solutions/tree/master/0621-task-scheduler) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Harshitastic/LC-solutions/tree/master/0992-subarrays-with-k-different-integers) |
@@ -303,6 +307,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Harshitastic/LC-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/Harshitastic/LC-solutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Harshitastic/LC-solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Harshitastic/LC-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Merge Sort
 |  |
@@ -560,4 +565,8 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Harshitastic/LC-solutions/tree/master/0881-boats-to-save-people) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Harshitastic/LC-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
