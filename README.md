@@ -76,6 +76,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [3689-maximum-total-subarray-value-i](https://github.com/Harshitastic/LC-solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3731-find-missing-elements](https://github.com/Harshitastic/LC-solutions/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Harshitastic/LC-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Harshitastic/LC-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Harshitastic/LC-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Harshitastic/LC-solutions/tree/master/3903-smallest-stable-index-i) |
@@ -388,6 +389,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [3345-smallest-divisible-digit-product-i](https://github.com/Harshitastic/LC-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Harshitastic/LC-solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Harshitastic/LC-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4024-nearest-available-drone](https://github.com/Harshitastic/LC-solutions/tree/master/4024-nearest-available-drone) |
 ## Number Theory
 |  |
