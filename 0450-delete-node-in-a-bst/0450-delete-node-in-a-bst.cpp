@@ -16,7 +16,7 @@ public:
         if(root->val==key) return helper(root);
 
         TreeNode* cur=root;
-        while(cur!=NULL){
+        while(cur!=NULL){ // here cur is parent of the node which is to be deleted
             if(cur->val<key){
                 if(cur->right!=NULL && cur->right->val==key){
                     cur->right=helper(cur->right);
@@ -42,14 +42,14 @@ public:
     TreeNode* helper(TreeNode* cur){ //cur here is the node which is to be deleted
         if(cur->left==NULL) return cur->right;
         if(cur->right==NULL) return cur->left;
-        TreeNode* rchild=cur->right;
-        TreeNode* last=findlast(cur->left);
-        last->right=rchild;
-        return cur->left;
+        TreeNode* lchild=cur->left;
+        TreeNode* last=findlast(cur->right);
+        last->left=lchild;
+        return cur->right;
     }
     TreeNode* findlast(TreeNode* cur){ //cur here is the left child of the node which is to be deleted;
-        if(cur->right==NULL) return cur;
-        return findlast(cur->right);
+        if(cur->left==NULL) return cur;
+        return findlast(cur->left);
 
 
     }
