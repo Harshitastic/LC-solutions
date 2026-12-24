@@ -609,4 +609,8 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Harshitastic/LC-solutions/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/Harshitastic/LC-solutions/tree/master/0570-managers-with-at-least-5-direct-reports) |
 <!---LeetCode Topics End-->
