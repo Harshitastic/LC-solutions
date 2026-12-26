@@ -569,6 +569,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Harshitastic/LC-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Harshitastic/LC-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -581,6 +582,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0102-binary-tree-level-order-traversal](https://github.com/Harshitastic/LC-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Harshitastic/LC-solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Harshitastic/LC-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -624,4 +626,12 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Harshitastic/LC-solutions/tree/master/0570-managers-with-at-least-5-direct-reports) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
