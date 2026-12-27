@@ -56,6 +56,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0930-binary-subarrays-with-sum](https://github.com/Harshitastic/LC-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Harshitastic/LC-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Harshitastic/LC-solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitastic/LC-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1260-shift-2d-grid](https://github.com/Harshitastic/LC-solutions/tree/master/1260-shift-2d-grid) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshitastic/LC-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -448,6 +449,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0085-maximal-rectangle](https://github.com/Harshitastic/LC-solutions/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Harshitastic/LC-solutions/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
 | [1260-shift-2d-grid](https://github.com/Harshitastic/LC-solutions/tree/master/1260-shift-2d-grid) |
 ## Data Stream
 |  |
@@ -580,6 +582,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0733-flood-fill](https://github.com/Harshitastic/LC-solutions/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -595,6 +598,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0733-flood-fill](https://github.com/Harshitastic/LC-solutions/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
 ## DP on Trees
 |  |
 | ------- |
@@ -639,6 +643,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | ------- |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
