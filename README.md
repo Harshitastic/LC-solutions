@@ -30,6 +30,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0078-subsets](https://github.com/Harshitastic/LC-solutions/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/Harshitastic/LC-solutions/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0090-subsets-ii) |
+| [0130-surrounded-regions](https://github.com/Harshitastic/LC-solutions/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Harshitastic/LC-solutions/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Harshitastic/LC-solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Harshitastic/LC-solutions/tree/master/0169-majority-element) |
@@ -450,6 +451,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Harshitastic/LC-solutions/tree/master/0085-maximal-rectangle) |
+| [0130-surrounded-regions](https://github.com/Harshitastic/LC-solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Harshitastic/LC-solutions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Harshitastic/LC-solutions/tree/master/0994-rotting-oranges) |
@@ -573,6 +575,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0104-maximum-depth-of-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Harshitastic/LC-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0130-surrounded-regions](https://github.com/Harshitastic/LC-solutions/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Harshitastic/LC-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Harshitastic/LC-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Harshitastic/LC-solutions/tree/master/0199-binary-tree-right-side-view) |
@@ -594,6 +597,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0101-symmetric-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Harshitastic/LC-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0130-surrounded-regions](https://github.com/Harshitastic/LC-solutions/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Harshitastic/LC-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
@@ -646,6 +650,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Harshitastic/LC-solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
