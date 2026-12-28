@@ -87,6 +87,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [3876-construct-uniform-parity-array-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Harshitastic/LC-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harshitastic/LC-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4024-nearest-available-drone](https://github.com/Harshitastic/LC-solutions/tree/master/4024-nearest-available-drone) |
 ## String
 |  |
@@ -390,6 +391,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshitastic/LC-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/Harshitastic/LC-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harshitastic/LC-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
