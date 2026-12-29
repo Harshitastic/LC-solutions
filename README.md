@@ -78,6 +78,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshitastic/LC-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Harshitastic/LC-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Harshitastic/LC-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Harshitastic/LC-solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3731-find-missing-elements](https://github.com/Harshitastic/LC-solutions/tree/master/3731-find-missing-elements) |
@@ -290,6 +291,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0486-predict-the-winner](https://github.com/Harshitastic/LC-solutions/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/Harshitastic/LC-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Harshitastic/LC-solutions/tree/master/0877-stone-game) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Harshitastic/LC-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Linked List
 |  |
@@ -379,6 +381,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Harshitastic/LC-solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Harshitastic/LC-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Harshitastic/LC-solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Harshitastic/LC-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Prefix Sum
 |  |
@@ -658,4 +661,13 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
