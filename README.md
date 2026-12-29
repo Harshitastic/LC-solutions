@@ -583,6 +583,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0145-binary-tree-postorder-traversal](https://github.com/Harshitastic/LC-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Harshitastic/LC-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Harshitastic/LC-solutions/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Harshitastic/LC-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -603,6 +604,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0130-surrounded-regions](https://github.com/Harshitastic/LC-solutions/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Harshitastic/LC-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Harshitastic/LC-solutions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Harshitastic/LC-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0672-bulb-switcher-ii) |
@@ -660,14 +662,20 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Harshitastic/LC-solutions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Harshitastic/LC-solutions/tree/master/0207-course-schedule) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Harshitastic/LC-solutions/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
