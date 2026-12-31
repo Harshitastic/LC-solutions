@@ -103,6 +103,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0020-valid-parentheses](https://github.com/Harshitastic/LC-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Harshitastic/LC-solutions/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Harshitastic/LC-solutions/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/Harshitastic/LC-solutions/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/Harshitastic/LC-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Harshitastic/LC-solutions/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Harshitastic/LC-solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -138,6 +139,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshitastic/LC-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Harshitastic/LC-solutions/tree/master/0013-roman-to-integer) |
 | [0076-minimum-window-substring](https://github.com/Harshitastic/LC-solutions/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/Harshitastic/LC-solutions/tree/master/0127-word-ladder) |
 | [0138-copy-list-with-random-pointer](https://github.com/Harshitastic/LC-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Harshitastic/LC-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0142-linked-list-cycle-ii) |
@@ -606,6 +608,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0101-symmetric-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Harshitastic/LC-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/Harshitastic/LC-solutions/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Harshitastic/LC-solutions/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Harshitastic/LC-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
@@ -686,4 +689,8 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Harshitastic/LC-solutions/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Harshitastic/LC-solutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
