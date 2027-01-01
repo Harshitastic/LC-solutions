@@ -298,6 +298,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0435-non-overlapping-intervals](https://github.com/Harshitastic/LC-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/Harshitastic/LC-solutions/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/Harshitastic/LC-solutions/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/Harshitastic/LC-solutions/tree/master/0877-stone-game) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Harshitastic/LC-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -499,6 +500,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0355-design-twitter](https://github.com/Harshitastic/LC-solutions/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/Harshitastic/LC-solutions/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Harshitastic/LC-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshitastic/LC-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Tree
@@ -604,6 +606,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Harshitastic/LC-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Harshitastic/LC-solutions/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
@@ -625,6 +628,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Harshitastic/LC-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Harshitastic/LC-solutions/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Harshitastic/LC-solutions/tree/master/0994-rotting-oranges) |
@@ -684,6 +688,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0207-course-schedule](https://github.com/Harshitastic/LC-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
@@ -707,4 +712,8 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
