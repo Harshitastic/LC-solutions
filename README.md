@@ -63,6 +63,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitastic/LC-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1260-shift-2d-grid](https://github.com/Harshitastic/LC-solutions/tree/master/1260-shift-2d-grid) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshitastic/LC-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1833-maximum-ice-cream-bars](https://github.com/Harshitastic/LC-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Harshitastic/LC-solutions/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harshitastic/LC-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -468,6 +469,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Harshitastic/LC-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1260-shift-2d-grid](https://github.com/Harshitastic/LC-solutions/tree/master/1260-shift-2d-grid) |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Data Stream
 |  |
 | ------- |
@@ -477,6 +479,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/Harshitastic/LC-solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Sliding Window
 |  |
 | ------- |
@@ -497,6 +500,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0621-task-scheduler](https://github.com/Harshitastic/LC-solutions/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Harshitastic/LC-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshitastic/LC-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Tree
 |  |
 | ------- |
@@ -603,6 +607,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Harshitastic/LC-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -625,6 +630,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0994-rotting-oranges](https://github.com/Harshitastic/LC-solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Harshitastic/LC-solutions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## DP on Trees
 |  |
 | ------- |
@@ -671,6 +677,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0200-number-of-islands](https://github.com/Harshitastic/LC-solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/Harshitastic/LC-solutions/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
@@ -696,4 +703,8 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Harshitastic/LC-solutions/tree/master/0127-word-ladder) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
