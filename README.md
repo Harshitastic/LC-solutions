@@ -300,6 +300,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0678-valid-parenthesis-string](https://github.com/Harshitastic/LC-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/Harshitastic/LC-solutions/tree/master/0877-stone-game) |
+| [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Harshitastic/LC-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Harshitastic/LC-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Linked List
@@ -689,6 +690,7 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 | [0210-course-schedule-ii](https://github.com/Harshitastic/LC-solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Harshitastic/LC-solutions/tree/master/0547-number-of-provinces) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Harshitastic/LC-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Harshitastic/LC-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
@@ -711,9 +713,19 @@ I use this repository to practice Data Structures & Algorithms regularly and imp
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Harshitastic/LC-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/Harshitastic/LC-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Shortest Path
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Harshitastic/LC-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Harshitastic/LC-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Harshitastic/LC-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Harshitastic/LC-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 <!---LeetCode Topics End-->
